@@ -23,3 +23,15 @@ Label validation lives in `analysis/domain.py`. The workflow accepts a data sour
 ## Verification
 
 Run `python -m unittest discover -s tests` and `python analyze.py` from the repository root.
+
+<!-- fluxo -->
+## Análise com dados de demonstração
+
+O modelo avalia cada gênero separadamente, pois um filme pode pertencer a vários gêneros. Leia cada matriz como uma decisão de presença ou ausência daquele gênero.
+
+Execute `python analyze.py` sem argumentos para usar a amostra incluída ou gerada pelo projeto. A execução produz `output/evaluation.png` e grava o resumo em `output/summary.csv`.
+
+**1. Resultados separados por gênero de filme**
+
+![Resultados separados por gênero de filme](docs/fluxo/1.png)
+<!-- /fluxo -->
